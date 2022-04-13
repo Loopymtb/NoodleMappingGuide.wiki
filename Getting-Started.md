@@ -1,1 +1,1 @@
-Welcome to the Loopy's PreNoodle wiki!
+![](Images/GettingStarted.jpg)
