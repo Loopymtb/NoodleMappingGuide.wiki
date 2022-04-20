@@ -47,6 +47,85 @@ This is were you will be doing all your coding for noodle! To learn how and what
 
 ___
 
+# Chroma/Noodle Properties Syntax
+
+Everything you see here will and can be used with your scuffed walls functions! I would highly recommend looking over everything here because you will be using these properties for everything you do in noodle!
+
+Fist I should probably explain what the veriables mean:
+
+* `X` Means left and right
+* `Y` Means up and down
+* `Z` Means foward and backwards
+* `T` Means time
+* `E` Means [easings](https://easings.net)
+* `D` Means duration
+
+__Notes and Obstacle Properties__
+
+* `NJSOffset: number (decimal)` "This will effect the note speed"
+* `NJS: number (decimal)` "This will also effecr the note speed"
+* `Interactable: true/false` "This will make it so you can't feel or interact with a note, bomb, or wall"
+
+* `Fake: true/false` "This will make it so the note/wall will not be treated like a note/wall"
+
+* `Position: [x,y]`
+* `Rotation: [x,y,z] or number (decimal)`
+* `LocalRotation: [x,y,z]` "This will choose a corner of the wall/note to rotate around"
+
+__Note Properties__
+
+* `CutDirection: number (decimal)` "This will change the direction of your arrow"
+* `DisableNoteGravity: true/false` "When true, notes will no longer do their animation where they float up
+
+* `DisableNoteLook: true/false` "When true, notes will no longer rotate towards the player"
+
+__Obstacles Properties__
+
+* `Scale: [x,y,z]` "This will determine your size of of your note/wall"
+
+__Tracks Properties__
+
+* `Track: Tackname, the name could be anything you want` "This can be used to animate the player, notes, walls, and more!
+
+* `AnimateDefinitePosition: [x,y,z,t,"e"?]` "Using this you can animate a position of an object similar to how a keyframe works"
+
+* `AnimatePosition: [x,y,z,t,"e"?]` "Using this you can animate a position of an object similar to how a keyframe works"
+* `AnimateDissolve: [d,t,"e"?]` "When using this you can dissolve a note or wall"
+* `AnimateDissolveArrow: [d,t,"e"?]` "Using this you can dissolve the arrow of any note"
+* `AnimateColor: [r,g,b,a,t,"e"?]` "Using this you can literally just animate the color"
+* `AnimateRotation: [x,y,z,t,"e"?]` "Using this you can animate how and where you want an object to rotate"
+* `AnimateLocalRotation: [x,y,z,t,"e"?]` "Using this you can animate how and where you want an object to rotate around a corner of an object"
+* `AnimateScale: [x,y,z,t,"e"?]` "Using this you can animate the size of your object"
+* `AnimateInteractable:[i,t]`
+* `AnimateTime:[t,t,"e"?]`
+* `AnimateHeight: [v,t,"e"?]`
+* `AnimateAttenuation: [v,t,"e"?]`
+* `AnimateStartY: [v,t,"e"?]`
+* `AnimateOffset: [v,t,"e"?]`
+
+# Other Properties
+
+__Chroma Properties__
+
+* `Color: [r,g,b,a] (0-1)`
+* `DisableSpawnEffect: true/false`
+* `CPropID: number (integer)`
+* `CLightID: number (integer)`
+* `CGradientDuration: number (decimal)`
+* `CgradientStartColor: [r,g,b,a?]`
+* `CgradientEndColor: [r,g,b,a?]`
+* `CgradientEasing: string`
+* `CLockPosition: true/false`
+* `CPreciseSpeed: number (decimal)`
+* `CDirection: number (integer)`
+* `CNameFilter: string`
+* `CReset: true/false`
+* `CStep: number (decimal)`
+* `CProp: number (decimal)`
+* `CSpeed: number (decimal)`
+* `CCounterSpin: true/false`
+___
+
 <img src="https://github.com/Loopymtb/NoodleMappingGuild/blob/main/Images/beat-saber-screen-02-ps4-en-27nov18.jpg" width="530" height="140" />
 
 ## What is it?
@@ -57,7 +136,7 @@ Model To Wall is an amazing tool used to create amazing effects with walls, note
 <img src="https://github.com/Loopymtb/NoodleMappingGuide/blob/main/Images/mwt.jpg" width="100" height="100" />
 <img src="https://github.com/Loopymtb/NoodleMappingGuide/blob/main/Images/mwtr.jpg" width="100" height="100" />
 
-Thanks to sands for the awesome pictures
+Thanks to sands for awsome pictures
 
 ## How it works?
 
