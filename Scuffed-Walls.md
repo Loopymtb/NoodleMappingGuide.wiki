@@ -60,6 +60,8 @@ Fist I should probably explain what the veriables mean:
 * `E` Means [easings](https://easings.net)
 * `D` Means duration
 
+Keep in mind that your `time` is only between 0-1
+
 __Notes and Obstacle Properties__
 
 * `NJSOffset: number (decimal)` "This will effect the note speed"
