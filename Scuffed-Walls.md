@@ -45,7 +45,7 @@ If all steps were completed right a new file should of been created named "diffi
 
 This is were you will be doing all your coding for noodle! To learn how and what to do look below!
 
-<img src="https://github.com/Loopymtb/NoodleMappingGuild/blob/main/Images/beat-saber-screen-02-ps4-en-27nov18.jpg" width="380" height="130" />
+<img src="https://github.com/Loopymtb/NoodleMappingGuild/blob/main/Images/beat-saber-screen-02-ps4-en-27nov18.jpg" width="470" height="130" />
 
 ## What is it?
 
