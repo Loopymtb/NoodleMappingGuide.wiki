@@ -2,7 +2,7 @@
 ___
 
 # Welcome to Getting Started With Scuffed Walls
-Scuffed Walls is an amazing tool used to help develope noodle maps with very little to no coding knowledge!
+Scuffed Walls is an amazing tool used to help develop noodle maps with very little to no coding knowledge!
 
 Note: _I would highly recommend using Scuffed Walls rather then JS if you have no prior coding knowledge._
 
@@ -29,17 +29,17 @@ Once done if you have your map completely finished and ready to go then your goi
 
 When open you should see a Import to your difficulties (As seen in picture below) your going to want to choose the difficulty you want all your noodle mapping done in. For example, If you look in the picture below I have the difficulties, ExpertPlusLawless, and ExpertPlusStandard. For me I want to add noodle to ExpertPlusLawless so I would click 0 and then press enter.
 
-<img src="https://github.com/Loopymtb/NoodleMappingGuide/blob/main/Images/Import.PNG" width="380" height="100" />
+<img src="https://github.com/Loopymtb/NoodleMappingGuide/blob/main/Images/Import.PNG" width="470" height="100" />
 
 Once you have the difficulty selected you should see something that says "AutoImport Map" your going to always want to click Y and press enter.
 
-After that something new will pop up that says "Create a Backup of SW History" This will be your choice, what it does is creates a backup after every save, I would recommend chosing no but its your choice.
+After that something new will pop up that says "Create a Backup of SW History" This will be your choice, what it does is creates a backup after every save, I would recommend choosing no but its your choice.
 
 Now it will show one last thing that askes if you want to clear console on refresh, this is also your choice but I would recommend choosing yes. Once everything is complete you should see something that looks like this!
 
-<img src="https://github.com/Loopymtb/NoodleMappingGuide/blob/main/Images/SW.PNG" width="380" height="100" />
+<img src="https://github.com/Loopymtb/NoodleMappingGuide/blob/main/Images/SW.PNG" width="470" height="120" />
 
-If all steps were completed right a new file should of been created named "difficulty.sw" so for me it would be "ExpertPlusLawless_ScuffedWalls.sw" Your going to then want to open the .sw file with your IDE you chose in the biggning, for me im going to be using VSC but any IDE should work. Once oppened you should see something that looks like this
+If all steps were completed right a new file should of been created named "difficulty.sw" so for me it would be "ExpertPlusLawless_ScuffedWalls.sw" Your going to then want to open the .sw file with your IDE you chose in the beginning, for me im going to be using VSC but any IDE should work. Once opened you should see something that looks like this
 
 <img src="https://github.com/Loopymtb/NoodleMappingGuide/blob/main/Images/Setup.PNG" width="390" height="250" />
 
