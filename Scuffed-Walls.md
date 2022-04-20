@@ -57,6 +57,8 @@ Model To Wall is an amazing tool used to create amazing effects with walls, note
 <img src="https://github.com/Loopymtb/NoodleMappingGuide/blob/main/Images/mwt.jpg" width="100" height="100" />
 <img src="https://github.com/Loopymtb/NoodleMappingGuide/blob/main/Images/mwtr.jpg" width="100" height="100" />
 
+Thanks to sands for the awesome pictures
+
 ## How it works?
 
 Using the default cube in blender you can make awesome model's that convert to walls in game. __HOWEVER__ keep in mind this only works with the __DEFAULT__ that spawns in when you open blender and you can also copy and paste the cube by right clicking it and clicking copy/paste
