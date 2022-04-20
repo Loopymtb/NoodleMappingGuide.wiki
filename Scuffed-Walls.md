@@ -15,11 +15,9 @@ ___
 To start with the setup please install the latest version of scuffed walls [here](https://github.com/thelightdesigner/ScuffedWalls/releases) and install .Net [here.](https://dotnet.microsoft.com/en-us/download/dotnet/6.0)  To use this tool you should have completed all of your mapping done in either chromapper or MMA2 either one will work.
 
 Next, make sure you pick an IDE (Integrated Development Environment) that's best for you, 
-(Note: This will be used to write and edit your code during the processes of noodle mapping!) I 
-would highly recommend using VSCode (Visual Studio Code) download found here as it's what most people use when noodle mapping! Also, I would highly recommend NOT using Note Pad as it will be very difficult to manage your files and write your code.
+(Note: This will be used to write and edit your code during the processes of noodle mapping!)
 
-
-This is what your IDE will look like!
+The community largely uses [Visual Studio Code](https://code.visualstudio.com), as it's a very good and customizable IDE. I would personally recommend using this, as it is much easier to view your code compared to using notepad.
 
 <img src="https://github.com/Loopymtb/NoodleMappingGuide/blob/main/Images/VSC.png" width="380" height="250" />
 
@@ -27,15 +25,17 @@ Once done if you have your map completely finished and ready to go then your goi
 
 ![](https://github.com/Loopymtb/NoodleMappingGuide/blob/main/Images/SCBHj.gif)
 
-When open you should see a Import to your difficulties (As seen in picture below) your going to want to choose the difficulty you want all your noodle mapping done in. For example, If you look in the picture below I have the difficulties, ExpertPlusLawless, and ExpertPlusStandard. For me I want to add noodle to ExpertPlusLawless so I would click 0 and then press enter.
+When open you should see a Import to your difficulties (As seen in picture below) your going to want to choose the difficulty you want all your noodle mapping done in. You can view your options in the ScuffedWalls window, and you'll want to press the number that your difficulty is tied to and press Enter.
 
 <img src="https://github.com/Loopymtb/NoodleMappingGuide/blob/main/Images/Import.PNG" width="490" height="100" />
 
-Once you have the difficulty selected you should see something that says "AutoImport Map" your going to always want to click Y and press enter.
+There are three options that will appear after that you have the option of pressing `Y` or `N` to:
 
-After that something new will pop up that says "Create a Backup of SW History" This will be your choice, what it does is creates a backup after every save, I would recommend chosing no but its your choice.
+* AutoImport Map? (writes an import statement for created backup file) (y/n): Pressing `Y` here will take your existing map and add all of the notes, walls and lights back. If you press `N`, you will instead be given a blank map and your previous data will be saved in a version of your difficulty labelled `DifficultyName_Old.dat`. **THIS WILL DELETE YOUR MAP IF YOU PRESS `N`, SO PLEASE BACK UP YOUR MAP BEFORE CHOOSING THIS OPTION!!**
+* Create a Backup of SW History? (backs up .SW file on each save) (y/n): Pressing `Y` here will create backups of your code as you save and continue to modify the code. Pressing `N` does not make those backups.
+* Clear Console on Refresh? (y/n): Pressing `Y` here clears out all of the previous data in the ScuffedWalls window, clearing all the old text every time you save. Pressing `N` here keeps that old text and just continues the file underneath that.
 
-Now it will show one last thing that askes if you want to clear console on refresh, this is also your choice but I would recommend choosing yes. Once everything is complete you should see something that looks like this!
+Once you have finished selecting all of those options, you should see something like this!
 
 <img src="https://github.com/Loopymtb/NoodleMappingGuide/blob/main/Images/SW.PNG" width="380" height="100" />
 
