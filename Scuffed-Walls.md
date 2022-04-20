@@ -31,9 +31,9 @@ When open you should see a Import to your difficulties (As seen in picture below
 
 There are three options that will appear after that you have the option of pressing `Y` or `N` to:
 
-* AutoImport Map? (writes an import statement for created backup file) (y/n): Pressing `Y` here will take your existing map and add all of the notes, walls and lights back. If you press `N`, you will instead be given a blank map and your previous data will be saved in a version of your difficulty labelled `DifficultyName_Old.dat`. **THIS WILL DELETE YOUR MAP IF YOU PRESS `N`, SO PLEASE BACK UP YOUR MAP BEFORE CHOOSING THIS OPTION!!**
-* Create a Backup of SW History? (backs up .SW file on each save) (y/n): Pressing `Y` here will create backups of your code as you save and continue to modify the code. Pressing `N` does not make those backups.
-* Clear Console on Refresh? (y/n): Pressing `Y` here clears out all of the previous data in the ScuffedWalls window, clearing all the old text every time you save. Pressing `N` here keeps that old text and just continues the file underneath that.
+* `AutoImport Map? (writes an import statement for created backup file) (y/n):` Pressing `Y` here will take your existing map and add all of the notes, walls and lights back. If you press `N`, you will instead be given a blank map and your previous data will be saved in a version of your difficulty labelled `DifficultyName_Old.dat`. **THIS WILL DELETE YOUR MAP IF YOU PRESS `N`, SO PLEASE BACK UP YOUR MAP BEFORE CHOOSING THIS OPTION!!**
+* `Create a Backup of SW History? (backs up .SW file on each save) (y/n):` Pressing `Y` here will create backups of your code as you save and continue to modify the code. Pressing `N` does not make those backups.
+* `Clear Console on Refresh? (y/n):` Pressing `Y` here clears out all of the previous data in the ScuffedWalls window, clearing all the old text every time you save. Pressing `N` here keeps that old text and just continues the file underneath that.
 
 Once you have finished selecting all of those options, you should see something like this!
 
