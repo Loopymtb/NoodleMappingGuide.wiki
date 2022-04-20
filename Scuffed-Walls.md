@@ -39,7 +39,7 @@ Once you have finished selecting all of those options, you should see something 
 
 <img src="https://github.com/Loopymtb/NoodleMappingGuide/blob/main/Images/SW.PNG" width="380" height="100" />
 
-If all steps were completed right a new file should of been created named "difficulty.sw" so for me it would be "ExpertPlusLawless_ScuffedWalls.sw" Your going to then want to open the .sw file with your IDE you chose in the biggning, for me im going to be using VSC but any IDE should work. Once oppened you should see something that looks like this
+If all steps were completed right a new file should of been created named "difficulty.sw" so for me it would be "ExpertPlusLawless_ScuffedWalls.sw" Your going to then want to open the .sw file with your IDE you chose in the beginning, for me I'm going to be using VSC but any IDE should work. Once opened, you should see something that looks like this:
 
 <img src="https://github.com/Loopymtb/NoodleMappingGuide/blob/main/Images/Setup.PNG" width="390" height="250" />
 
@@ -51,55 +51,52 @@ ___
 
 Everything you see here will and can be used with your scuffed walls functions! I would highly recommend looking over everything here because you will be using these properties for everything you do in noodle!
 
-Fist I should probably explain what the veriables mean:
+First I will explain what the common variables mean:
 
-* `X` Means left and right
-* `Y` Means up and down
-* `Z` Means foward and backwards
-* `T` Means time
-* `E` Means [easings](https://easings.net)
-* `D` Means duration
-
-Keep in mind that your `time` is only between 0-1
+* `x` Means left and right
+* `y` Means up and down
+* `z` Means forward and backwards
+* `t` Means time. Time for an object begins at `t=0`, and ends at `t=1`. To change how long `t` is, you will need to change the `duration`.
+* `e` Means [easings](https://easings.net)
+* `d` Means dissolve. `0` is completely invisible and `1` is completely visible.
 
 __Notes and Obstacle Properties__
 
-* `NJSOffset: number (decimal)` "This will effect the note speed"
-* `NJS: number (decimal)` "This will also effecr the note speed"
-* `Interactable: true/false` "This will make it so you can't feel or interact with a note, bomb, or wall"
+* `NJSOffset: number (decimal)` "This will affect the note speed."
+* `NJS: number (decimal)` "This will also affect the note speed."
+* `Interactable: true/false` "This will make it so you can't feel or interact with a note, bomb, or wall."
 
-* `Fake: true/false` "This will make it so the note/wall will not be treated like a note/wall"
+* `Fake:true/false` "This will make it so the note/wall will not be treated like a note/wall. This generally helps with loading a map as well as making it less laggy when playing."
 
 * `Position: [x,y]`
-* `Rotation: [x,y,z] or number (decimal)`
-* `LocalRotation: [x,y,z]` "This will choose a corner of the wall/note to rotate around"
+* `Rotation: [x,y,z] or number (decimal)` "Rotation is based around [global positioning](https://github.com/Aeroluna/Heck/wiki/AnimationProperties#_rotation).
+* `LocalRotation: [x,y,z]` "This will rotate based around a corner of the object, the front bottom left to be precise."
 
 __Note Properties__
 
-* `CutDirection: number (decimal)` "This will change the direction of your arrow"
-* `DisableNoteGravity: true/false` "When true, notes will no longer do their animation where they float up
-
-* `DisableNoteLook: true/false` "When true, notes will no longer rotate towards the player"
+* `CutDirection:0-8 (Number)` "This will change the direction of your arrow."
+* `DisableNoteGravity: true/false` "When true, notes will no longer do their animation where they float up."
+* `DisableNoteLook: true/false` "When true, notes will no longer rotate towards the player."
 
 __Obstacles Properties__
 
-* `Scale: [x,y,z]` "This will determine your size of of your note/wall"
+* `Scale: [x,y,z]` "This will determine the size of of your note/wall."
 
 __Tracks Properties__
 
-* `Track: Tackname, the name could be anything you want` "This can be used to animate the player, notes, walls, and more!
+* `Track: Trackname, the name could be anything you want` "This can be used to animate the player, notes, walls, and more! Commonly, it can be used to animate several objects at once."
 
-* `AnimateDefinitePosition: [x,y,z,t,"e"?]` "Using this you can animate a position of an object similar to how a keyframe works"
+* `AnimateDefinitePosition: [x,y,z,t,"e"?]` "Using this you can animate a position of an object similar to how a keyframe works. DefinitePosition controls the **absolute** position of an object, meaning that the `x`,`y` and `z` provided are ***exactly where the object will be.***"
 
-* `AnimatePosition: [x,y,z,t,"e"?]` "Using this you can animate a position of an object similar to how a keyframe works"
-* `AnimateDissolve: [d,t,"e"?]` "When using this you can dissolve a note or wall"
-* `AnimateDissolveArrow: [d,t,"e"?]` "Using this you can dissolve the arrow of any note"
-* `AnimateColor: [r,g,b,a,t,"e"?]` "Using this you can literally just animate the color"
-* `AnimateRotation: [x,y,z,t,"e"?]` "Using this you can animate how and where you want an object to rotate"
-* `AnimateLocalRotation: [x,y,z,t,"e"?]` "Using this you can animate how and where you want an object to rotate around a corner of an object"
+* `AnimatePosition: [x,y,z,t,"e"?]` "Using this you can animate a position of an object similar to how a keyframe works. **Position is based off of its normal position and movement, meaning the note or wall will still move towards the player**."
+* `AnimateDissolve: [d,t,"e"?]` "Using this you can dissolve a note or wall."
+* `AnimateDissolveArrow: [d,t,"e"?]` "Using this you can dissolve **only** the arrow of any note."
+* `AnimateColor: [r,g,b,a,t,"e"?]` "Using this you can animate the color of an object."
+* `AnimateRotation: [x,y,z,t,"e"?]` "Using this you can animate the `Rotation` of an object."
+* `AnimateLocalRotation: [x,y,z,t,"e"?]` "Using this you can animate the `LocalRotation` of an object."
 * `AnimateScale: [x,y,z,t,"e"?]` "Using this you can animate the size of your object"
-* `AnimateInteractable:[i,t]`
-* `AnimateTime:[t,t,"e"?]`
+* `AnimateInteractable:[i,t]` "Using this you can choose when an object is interactable, meaning when it can be touched/cut by a player."
+* `AnimateTime:[t,t,"e"?]` "This can be used to modify when certain time values happen for a note or wall. Generally this should be avoided, and instead use `duration` and other properties to control the flow of time for an object."
 * `AnimateHeight: [v,t,"e"?]`
 * `AnimateAttenuation: [v,t,"e"?]`
 * `AnimateStartY: [v,t,"e"?]`
@@ -138,7 +135,7 @@ Model To Wall is an amazing tool used to create amazing effects with walls, note
 <img src="https://github.com/Loopymtb/NoodleMappingGuide/blob/main/Images/mwt.jpg" width="100" height="100" />
 <img src="https://github.com/Loopymtb/NoodleMappingGuide/blob/main/Images/mwtr.jpg" width="100" height="100" />
 
-Thanks to sands for awsome pictures
+Thanks to sands for awesome pictures
 
 ## How it works?
 
