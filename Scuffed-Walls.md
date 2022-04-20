@@ -29,7 +29,7 @@ Once done if you have your map completely finished and ready to go then your goi
 
 When open you should see a Import to your difficulties (As seen in picture below) your going to want to choose the difficulty you want all your noodle mapping done in. For example, If you look in the picture below I have the difficulties, ExpertPlusLawless, and ExpertPlusStandard. For me I want to add noodle to ExpertPlusLawless so I would click 0 and then press enter.
 
-<img src="https://github.com/Loopymtb/NoodleMappingGuide/blob/main/Images/Import.PNG" width="380" height="100" />
+<img src="https://github.com/Loopymtb/NoodleMappingGuide/blob/main/Images/Import.PNG" width="490" height="100" />
 
 Once you have the difficulty selected you should see something that says "AutoImport Map" your going to always want to click Y and press enter.
 
