@@ -2,7 +2,7 @@
 ___
 
 # Welcome to Getting Started With Scuffed Walls
-Scuffed Walls is an amazing tool used to help develope noodle maps with very little to no coding knowledge!
+Scuffed Walls is an amazing tool used to help develop noodle maps with very little to no coding knowledge!
 
 Note: _I would highly recommend using Scuffed Walls rather then JS if you have no prior coding knowledge._
 
