@@ -44,7 +44,6 @@ If all steps were completed right a new file should of been created named "diffi
 <img src="https://github.com/Loopymtb/NoodleMappingGuide/blob/main/Images/Setup.PNG" width="390" height="250" />
 
 This is were you will be doing all your coding for noodle! To learn how and what to do look below!
-
 ___
 
 # Chroma/Noodle Properties Syntax
@@ -125,22 +124,104 @@ __Chroma Properties__
 * `CCounterSpin: true/false`
 ___
 
-<img src="https://github.com/Loopymtb/NoodleMappingGuild/blob/main/Images/beat-saber-screen-02-ps4-en-27nov18.jpg" width="530" height="140" />
+# Scuffed Walls Functions
+
+A function is what you use in noodle to tell the game what to do and when to do it. You can use functions to create new objects such as Walls or Notes, or you can change existing parts of a map such as AppendWalls, AnimateTrack, or Environment. An example of a function can be found below:
+
+```
+5:TextToWall
+  Path:font.dae
+  line:BeatSaber
+  thicc:12
+  size:0.1
+  position:[0,2]
+```
+The function seen above spawns the text "BeatSaber" at beat 5 of your map/song
+
+So now that you should have a basic understading of what a function is lets get started with all the amazing functions you can use in all your maps!
+
+Here is a list of all the Scuffed Walls functions!
+
+* AppendWalls
+* AppendNotes
+* AppendEvents
+* TextToWall
+* ModelToWall
+* Environment
+* Blackout
+* Import
+* Run
+* Wall
+* Note
+* AnimateTrack
+* AssignPathAnimation
+* AssignPlayerToTrack
+* ParentTrack
+* PointDefinition
+* ImageToWall
+
+
+___
+
+# ModelToWall
 
 ## What is it?
 
 Model To Wall is an amazing tool used to create amazing effects with walls, notes, and bombs through blender. Some examples can be seen below:
 
-<img src="https://github.com/Loopymtb/NoodleMappingGuide/blob/main/Images/mwneh.jpg" width="100" height="100" />
-<img src="https://github.com/Loopymtb/NoodleMappingGuide/blob/main/Images/mwt.jpg" width="100" height="100" />
-<img src="https://github.com/Loopymtb/NoodleMappingGuide/blob/main/Images/mwtr.jpg" width="100" height="100" />
+<img src="https://github.com/Loopymtb/NoodleMappingGuide/blob/main/Images/mwneh.jpg" width="150" height="150"/>
+<img src="https://github.com/Loopymtb/NoodleMappingGuide/blob/main/Images/mwt.jpg" width="150" height="150" />
+<img src="https://github.com/Loopymtb/NoodleMappingGuide/blob/main/Images/mwtr.jpg" width="150" height="150" />
 
 Thanks to sands for awesome pictures
 
-## How it works?
+## __How it works?__
 
-Using the default cube in blender you can make awesome model's that convert to walls in game. __HOWEVER__ keep in mind this only works with the __DEFAULT__ that spawns in when you open blender and you can also copy and paste the cube by right clicking it and clicking copy/paste
+Using the default cube in blender you can make awesome model's that convert to walls in game. __HOWEVER__ keep in mind this only works with the __DEFAULT__ cube that spawns in when you open blender and you can also copy and paste the cube by right clicking it and clicking copy/paste, You can also animate and resize the cube in anyway you want as longs as the mesh doesn't change.
 
 This is what the default cube looks like!
 
 <img src="https://github.com/Loopymtb/NoodleMappingGuild/blob/main/Images/Blender.PNG" width="200" height="200" />
+
+## __Changing Wall Color__
+
+Using this methoed you can also change the color of the walls you want to apper in game that are represented by your model! To do this your going to want to change the materials color found in the image below:
+
+<img src="https://github.com/Loopymtb/NoodleMappingGuide/blob/main/Images/Mat.png" width="180" height="260" />
+
+Next your going to want to click `new` as seen in picture below, this will make a new material for you selected object.
+
+<img src="https://github.com/Loopymtb/NoodleMappingGuide/blob/main/Images/NewMat.png" width="200" height="170" />
+
+After that your going to want to click `Surface` and that should open a drop down menu where you should see something that says `Base Color` as seen in the image below, click on that and changing that color will change the color of the object you have selected and the color of the wall in game.
+
+<img src="https://github.com/Loopymtb/NoodleMappingGuide/blob/main/Images/Basecolor.png" width="180" height="190" />
+
+## __Animating Your Walls__
+
+You can also animate your walls using blender keyframing! However im not going to explain how to Keyframe in this guide but if you want an amazing youtube tutorial on how to then one can be found [here.](https://www.youtube.com/watch?v=LP9FIMuFLwg)
+
+## __Importing Your Model__
+
+Once you have finished your amazing model and your ready to finally import it your going to want to follow these steps!
+
+In the top right corner you should see something that says `File`, go ahead and click on that and where it says `Export` click on that too, after that it should bring up a pop up with all your export settings.
+
+__(THIS IS VERY IMPORTANT)__ Now that you have the pop up open your going to want to make sure you have these exact settings as seen in the image below __(MAKE SURE YOU DO THIS EVERYTIME YOU EXPORT)__ If everything looks right then go ahead and export you model.
+
+<img src="https://github.com/Loopymtb/NoodleMappingGuide/blob/main/Images/Export.PNG" width="200" height="130" />
+
+Once you have compleated everything your going to want to head back into your IDE and this is where your functions are going to come in handy. For more info on functions click [here.]()
+
+With model to wall your going to want to use the function `ModelToWall` and with that you can use any of these [properties.](https://github.com/Loopymtb/NoodleMappingGuide/wiki/Scuffed-Walls#chromanoodle-properties-syntax) An example can be seen below:
+
+```
+0:ModelToWall
+  path:Model.dae
+  duration:70
+  alpha:-5
+  thicc:12
+```
+What this does is it will tell the game at beat 0 to spawn your model with a duration of 70, a alpha of -5, and it will set the thiccness to 12. And thats pretty much it! if everything worked fine then you shoulden't see any errors in the scuffed walls console.
+
+# Text To Wall
