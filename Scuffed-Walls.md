@@ -146,7 +146,7 @@ Here is a list of all the Scuffed Walls functions!
 * AppendNotes
 * AppendEvents
 * TextToWall
-* ModelToWall
+* [ModelToWall](https://github.com/Loopymtb/NoodleMappingGuide/wiki/Scuffed-Walls#modeltowall)
 * Environment
 * Blackout
 * Import
