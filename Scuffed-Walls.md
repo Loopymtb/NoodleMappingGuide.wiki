@@ -201,6 +201,9 @@ After that your going to want to click `Surface` and that should open a drop dow
 
 You can also animate your walls using blender keyframing! However I'm not going to explain how to Keyframe in this guide but if you want an amazing youtube tutorial on how to then one can be found [here.](https://www.youtube.com/watch?v=LP9FIMuFLwg)
 
+However, once you are done animating it is required to bake your animations so ModelToWall can understand it properly. If you don't know how to bake an animation, you can find out [here](https://github.com/Loopymtb/NoodleMappingGuide/raw/main/Images/mwneh.jpg)
+
+
 ## __Importing Your Model__
 
 Once you have finished your amazing model and your ready to finally import it your going to want to follow these steps!
