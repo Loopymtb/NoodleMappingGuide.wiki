@@ -138,7 +138,7 @@ A function is what you use in noodle to tell the game what to do and when to do 
 ```
 The function seen above spawns the text "BeatSaber" at beat 5 of your map/song
 
-So now that you should have a basic understading of what a function is lets get started with all the amazing functions you can use in all your maps!
+So now that you should have a basic understanding of what a function is lets get started with all the amazing functions you can use in all your maps!
 
 Here is a list of all the Scuffed Walls functions!
 
@@ -185,7 +185,7 @@ This is what the default cube looks like!
 
 ## __Changing Wall Color__
 
-Using this methoed you can also change the color of the walls you want to apper in game that are represented by your model! To do this your going to want to change the materials color found in the image below:
+Using this method you can also change the color of the walls you want to appear in game that are represented by your model! To do this your going to want to change the materials color found in the image below:
 
 <img src="https://github.com/Loopymtb/NoodleMappingGuide/blob/main/Images/Mat.png" width="180" height="260" />
 
@@ -199,7 +199,7 @@ After that your going to want to click `Surface` and that should open a drop dow
 
 ## __Animating Your Walls__
 
-You can also animate your walls using blender keyframing! However im not going to explain how to Keyframe in this guide but if you want an amazing youtube tutorial on how to then one can be found [here.](https://www.youtube.com/watch?v=LP9FIMuFLwg)
+You can also animate your walls using blender keyframing! However I'm not going to explain how to Keyframe in this guide but if you want an amazing youtube tutorial on how to then one can be found [here.](https://www.youtube.com/watch?v=LP9FIMuFLwg)
 
 ## __Importing Your Model__
 
@@ -211,7 +211,7 @@ __(THIS IS VERY IMPORTANT)__ Now that you have the pop up open your going to wan
 
 <img src="https://github.com/Loopymtb/NoodleMappingGuide/blob/main/Images/Export.PNG" width="200" height="130" />
 
-Once you have compleated everything your going to want to head back into your IDE and this is where your functions are going to come in handy. For more info on functions click [here.]()
+Once you have completed everything your going to want to head back into your IDE and this is where your functions are going to come in handy. For more info on functions click [here.]()
 
 With model to wall your going to want to use the function `ModelToWall` and with that you can use any of these [properties.](https://github.com/Loopymtb/NoodleMappingGuide/wiki/Scuffed-Walls#chromanoodle-properties-syntax) An example can be seen below:
 
@@ -222,6 +222,6 @@ With model to wall your going to want to use the function `ModelToWall` and with
   alpha:-5
   thicc:12
 ```
-What this does is it will tell the game at beat 0 to spawn your model with a duration of 70, a alpha of -5, and it will set the thiccness to 12. And thats pretty much it! if everything worked fine then you shoulden't see any errors in the scuffed walls console.
+What this does is it will tell the game at beat 0 to spawn your model with a duration of 70, a alpha of -5, and it will set the thickness to 12. And that's pretty much it! if everything worked fine then you shouldn't see any errors in the scuffed walls console.
 
 # Text To Wall
