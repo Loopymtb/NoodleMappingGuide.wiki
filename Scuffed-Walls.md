@@ -218,7 +218,7 @@ Once you have completed everything your going to want to head back into your IDE
 
 With model to wall your going to want to use the function `ModelToWall` and with that you can use any of these [properties.](https://github.com/Loopymtb/NoodleMappingGuide/wiki/Scuffed-Walls#chromanoodle-properties-syntax) An example can be seen below:
 
-```
+```js
 0:ModelToWall
   path:Model.dae
   duration:70
@@ -228,3 +228,33 @@ With model to wall your going to want to use the function `ModelToWall` and with
 What this does is it will tell the game at beat 0 to spawn your model with a duration of 70, a alpha of -5, and it will set the thickness to 12. And that's pretty much it! if everything worked fine then you shouldn't see any errors in the scuffed walls console.
 
 # Text To Wall
+
+Text to wall is a tool used for creating, you guessed it, text! This can be used in your maps to create some amazing lyrics and enhance the experirence of your maps! Some examples of TXT can be seen below:
+
+<img src="https://github.com/Loopymtb/NoodleMappingGuide/blob/main/Images/txt.jpg" width="170" height="90"/>
+<img src="https://github.com/Loopymtb/NoodleMappingGuide/blob/main/Images/txt2.jpg" width="170" height="90" />
+<img src="https://github.com/Loopymtb/NoodleMappingGuide/blob/main/Images/txt5.jpg" width="170" height="90" />
+
+With Text To Wall your going to want to use the function `TextToWall` and with that you can use any of these [properties.](https://github.com/Loopymtb/NoodleMappingGuide/wiki/Scuffed-Walls#chromanoodle-properties-syntax) An example can be seen below:
+
+```js
+0:TextToWall
+  path:font.dae
+  line:Hello Map
+  letting:2
+  size:0.1
+  animatedefiniteposition:[-5,10,20,0],[5,10,20,1]
+```
+What this example does is tell the game to spawn the text "Hello map" at beat 0 and then the text is animated using `animatedefiniteposition` from -5 to the left to 5 to the right
+
+## Some basic properties you should know:
+
+* `path:` this is used to pick the font you want, all fonts can be fount here. then after `path: type out the name of the .dae font you downloaded`
+
+* `line:` This is what you would want you text to say (Can say anything you want!)
+
+* `letting:` This is the spacing between letters
+
+* `Any` of these [properties](https://github.com/Loopymtb/NoodleMappingGuide/wiki/Scuffed-Walls#chromanoodle-properties-syntax) can also be used
+
+And thats pretty much it! For any help please visit Loopymtb#7958 or the noodle extensions discord server.
