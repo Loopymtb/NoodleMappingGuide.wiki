@@ -4,9 +4,9 @@ ___
 # Welcome to Getting Started With Scuffed Walls
 Scuffed Walls is an amazing tool used to help develop noodle maps with very little to no coding knowledge!
 
-Note: _I would highly recommend using Scuffed Walls rather then JS if you have no prior coding knowledge._
+Note: _I would highly recommend using Scuffed Walls rather than JS if you have no prior coding knowledge._
 
-Everything that I'm going to discuss here will all be documented in the SW documentation found -> [here.](https://github.com/thelightdesigner/ScuffedWalls) The only thing I'm going to do differently is explain step by step on how and what to do with scuffed walls and explain the most common issues.
+Everything that I'm going to discuss here will all be documented in the SW documentation found -> [here.](https://github.com/thelightdesigner/ScuffedWalls) The only thing I'm going to do differently is explained step by step how and what to do with scuffed walls and explain the most common issues.
 
 ___
 
@@ -25,14 +25,14 @@ Once done if you have your map completely finished and ready to go then your goi
 
 ![](https://github.com/Loopymtb/NoodleMappingGuide/blob/main/Images/SCBHj.gif)
 
-When open you should see a Import to your difficulties (As seen in picture below) your going to want to choose the difficulty you want all your noodle mapping done in. You can view your options in the ScuffedWalls window, and you'll want to press the number that your difficulty is tied to and press Enter.
+When open you should see an Import to your difficulties (As seen in the picture below) your going to want to choose the difficulty you want all your noodle mapping done. You can view your options in the ScuffedWalls window, and you'll want to press the number that your difficulty is tied to and press Enter.
 
 <img src="https://github.com/Loopymtb/NoodleMappingGuide/blob/main/Images/Import.PNG" width="490" height="100" />
 
-There are three options that will appear after that you have the option of pressing `Y` or `N` to:
+There are three options that will appear after that you have the option of pressing `Y` or `N`:
 
 * `AutoImport Map? (writes an import statement for created backup file) (y/n):` Pressing `Y` here will take your existing map and add all of the notes, walls and lights back. It will also store your previous map in a version of your difficulty labelled `DifficultyName_Old.dat` If you press `N`, you will instead be given a blank map. **THIS WILL DELETE YOUR MAP IF YOU PRESS `N`, SO PLEASE BACK UP YOUR MAP BEFORE CHOOSING THIS OPTION!!**
-* `Create a Backup of SW History? (backs up .SW file on each save) (y/n):` Pressing `Y` here will create backups of your code as you save and continue to modify the code. Pressing `N` does not make those backups.
+* `Create a Backup of SW History? (backs up.SW file on each save) (y/n):` Pressing `Y` here will create backups of your code as you save and continue to modify the code. Pressing `N` does not make those backups.
 * `Clear Console on Refresh? (y/n):` Pressing `Y` here clears out all of the previous data in the ScuffedWalls window, clearing all the old text every time you save. Pressing `N` here keeps that old text and just continues the file underneath that.
 
 Once you have finished selecting all of those options, you should see something like this!
@@ -225,7 +225,7 @@ With model to wall your going to want to use the function `ModelToWall` and with
   alpha:-5
   thicc:12
 ```
-What this does is it will tell the game at beat 0 to spawn your model with a duration of 70, a alpha of -5, and it will set the thickness to 12. And that's pretty much it! if everything worked fine then you shouldn't see any errors in the scuffed walls console.
+What this does is it will tell the game at beat 0 to spawn your model with a duration of 70, an alpha of -5, and it will set the thickness to 12. And that's pretty much it! if everything worked fine then you shouldn't see any errors in the scuffed walls console.
 
 # Text To Wall
 
@@ -249,12 +249,12 @@ What this example does is tell the game to spawn the text "Hello map" at beat 0 
 
 ## Some basic properties you should know:
 
-* `path:` this is used to pick the font you want, all fonts can be fount here. then after `path: type out the name of the .dae font you downloaded`
+* `path:` this is used to pick the font you want, all fonts can be found here. then after `path: type out the name of the .dae font you downloaded`
 
-* `line:` This is what you would want you text to say (Can say anything you want!)
+* `line:` This is what you would want your text to say (Can say anything you want!)
 
 * `letting:` This is the spacing between letters
 
 * `Any` of these [properties](https://github.com/Loopymtb/NoodleMappingGuide/wiki/Scuffed-Walls#chromanoodle-properties-syntax) can also be used
 
-And thats pretty much it! For any help please visit Loopymtb#7958 or the noodle extensions discord server.
+And that's pretty much it! For any help please visit Loopymtb#7958 or the noodle extensions discord server.
