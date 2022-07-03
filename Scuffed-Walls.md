@@ -4,15 +4,15 @@ ___
 # Welcome to Getting Started With Scuffed Walls
 Scuffed Walls is an amazing tool used to help develop noodle maps with very little to no coding knowledge!
 
-Note: _I would highly recommend using Scuffed Walls rather than JS if you have no prior coding knowledge._
+Note: _I would highly recommend using Scuffed Walls rather than JS if you have no prior coding knowledge since it's a text-based editor._
 
-Everything that I'm going to discuss here will all be documented in the SW documentation found -> [here.](https://github.com/thelightdesigner/ScuffedWalls) The only thing I'm going to do differently is explained step by step how and what to do with scuffed walls and explain the most common issues.
+Everything that I'm going to discuss here will all be documented in the SW documentation found -> [here](https://github.com/thelightdesigner/ScuffedWalls). The only thing I'm going to do differently is explained step by step how and what to do with scuffed walls and explain the most common issues.
 
 ___
 
 # Scuffed Walls Setup
 
-To start with the setup please install the latest version of scuffed walls [here](https://github.com/thelightdesigner/ScuffedWalls/releases) and install .Net [here.](https://dotnet.microsoft.com/en-us/download/dotnet/6.0)  To use this tool you should have completed all of your mapping done in either chromapper or MMA2 either one will work.
+To start with the setup please install the latest version of scuffed walls [here](https://github.com/thelightdesigner/ScuffedWalls/releases) and install .Net [here.](https://dotnet.microsoft.com/en-us/download/dotnet/6.0)  To use this tool you should have completed all of your mapping done in either chromapper or MMA2 either one will work(Chromapper recommended).
 
 Next, make sure you pick an IDE (Integrated Development Environment) that's best for you, 
 (Note: This will be used to write and edit your code during the processes of noodle mapping!)
@@ -31,7 +31,7 @@ When open you should see an Import to your difficulties (As seen in the picture 
 
 There are three options that will appear after that you have the option of pressing `Y` or `N`:
 
-* `AutoImport Map? (writes an import statement for created backup file) (y/n):` Pressing `Y` here will take your existing map and add all of the notes, walls and lights back. It will also store your previous map in a version of your difficulty labelled `DifficultyName_Old.dat` If you press `N`, you will instead be given a blank map. **THIS WILL DELETE YOUR MAP IF YOU PRESS `N`, SO PLEASE BACK UP YOUR MAP BEFORE CHOOSING THIS OPTION!!**
+* `AutoImport Map? (writes an import statement for created backup file) (y/n):` Pressing `Y` here will take your existing map and add all of the notes, walls, and lights back. It will also store your previous map in a version of your difficulty labeled `DifficultyName_Old.dat` If you press `N`, you will instead be given a blank map. **THIS WILL DELETE YOUR MAP IF YOU PRESS `N`, SO PLEASE BACK UP YOUR MAP BEFORE CHOOSING THIS OPTION!!**
 * `Create a Backup of SW History? (backs up.SW file on each save) (y/n):` Pressing `Y` here will create backups of your code as you save and continue to modify the code. Pressing `N` does not make those backups.
 * `Clear Console on Refresh? (y/n):` Pressing `Y` here clears out all of the previous data in the ScuffedWalls window, clearing all the old text every time you save. Pressing `N` here keeps that old text and just continues the file underneath that.
 
@@ -39,7 +39,7 @@ Once you have finished selecting all of those options, you should see something 
 
 <img src="https://github.com/Loopymtb/NoodleMappingGuide/blob/main/Images/SW.PNG" width="380" height="100" />
 
-If all steps were completed right a new file should of been created named "difficulty.sw" so for me it would be "ExpertPlusLawless_ScuffedWalls.sw" Your going to then want to open the .sw file with your IDE you chose in the beginning, for me I'm going to be using VSC but any IDE should work. Once opened, you should see something that looks like this:
+If all steps were completed right a new file should have been created named "difficulty.sw" so for me it would be "ExpertPlusLawless_ScuffedWalls.sw" You're going to then want to open the .sw file with your IDE you chose in the beginning, for me I'm going to be using VSC but any IDE should work. Once opened, you should see something that looks like this:
 
 <img src="https://github.com/Loopymtb/NoodleMappingGuide/blob/main/Images/Setup.PNG" width="390" height="250" />
 
@@ -52,12 +52,16 @@ Everything you see here will and can be used with your scuffed walls functions! 
 
 First I will explain what the common variables mean:
 
-* `x` Means left and right
-* `y` Means up and down
-* `z` Means forward and backwards
+* `x` Means left and right (- left, + right)
+* `y` Means up and down (- down, + up)
+* `z` Means forward and backward (- backward, + forward)
 * `t` Means time. Time for an object begins at `t=0`, and ends at `t=1`. To change how long `t` is, you will need to change the `duration`.
-* `e` Means [easings](https://easings.net)
+* `e` Means easing. you can find all the supported easings [here](https://easings.net). on the scuffed walls docs, it will be with `?` next to it because it is optional. not applying any easing will cause the animation to be linear. (easings can add a lot of touch and polish so choose wisely)
 * `d` Means dissolve. `0` is completely invisible and `1` is completely visible.
+* `s` Means spline. As you can see in the picture below, it connects keyframes smoothly. **Currently, the only supported spline is `"splineCatmullRom"`. only works on position and rotation**.
+
+<img src="https://github.com/Loopymtb/NoodleMappingGuide/blob/main/Images/splinevslinear.png" width="380" height="250" />
+
 
 __Notes and Obstacle Properties__
 
