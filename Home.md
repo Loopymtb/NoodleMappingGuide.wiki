@@ -2,7 +2,7 @@
 ___
 
 # Welcome to Getting Started
-So your here because you wanna learn noodle, if so, congrats you are in the right place! however I should mention 1 thing when comes to learning noodle, when learning noodle you __MUST__ do lots of research __and__ reading(you can join the NE server for help). There is no real way to get out of doing that but if your'e willing to do everything it takes to learn then your most likely going to enjoy your time learning noodle!
+So you're here because you wanna learn noodle, if so, congrats you are in the right place! however I should mention 1 thing when comes to learning noodle, when learning noodle you __MUST__ do lots of research __and__ reading(you can join the NE server for help). There is no real way to get out of doing that but if you're willing to do everything it takes to learn then your most likely going to enjoy your time learning noodle!
 
 This guide is meant for people without any coding knowledge however you will have to learn some basic coding which shouldn't be too big of a problem as most people learn pretty fast.
 
