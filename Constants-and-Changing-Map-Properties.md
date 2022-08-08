@@ -1,6 +1,3 @@
-### This Page is still **Incomplete!**
-I am still working on finishing this tutorial, so wait a bit for the finished product.
-
 # Constants
 Before we we change any map properties, we need to learn Constants. Constants makes it easier to call common values we use a lot, like:
 - Map Settings
