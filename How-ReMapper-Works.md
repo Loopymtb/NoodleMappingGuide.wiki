@@ -45,7 +45,7 @@ What this code does is take our map variable we just made and applies the `save(
 
 That is how the basis of how ReMapper works and features that make ReMapper so useful when making Modcharts!
 
-[Click here](https://github.com/Nasafrasa/ReMapperTutorials/wiki/Constants-and-Changing-Map-Properties) to continue the tutorial.
+[Click here](https://github.com/Loopymtb/NoodleMappingGuide/wiki/Constants-and-Changing-Map-Properties) to continue the tutorial.
 
 
 ### Sidenotes:
