@@ -16,5 +16,3 @@ Javascript or Typescript is recommended because you can get the most support wit
 For more information on getting started with Scripting please check out Stormpacer's amazing noodle guide which can be found [here](https://github.com/StormPacer/How-to-Noodle/wiki). (Javascript)
 
 For any help with Noodle or Mapping issues please DM `Loopymtb#7958`/`TzurS11#1111` or Join the noodle extensions [discord server](https://discord.gg/E2vQaBbYem).
-
-nasafrasa test
