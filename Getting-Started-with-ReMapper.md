@@ -1,6 +1,3 @@
-### This Page is still **Incomplete!**
-I am still working on finishing this tutorial, so wait a bit for the finished product.
-
 # Getting Started with ReMapper
 ## Is this even the right tutorial for you?
 So you want to start making some cool modcharts hey? Well your in luck! You should check below first to see if this is the tutorial for you:
