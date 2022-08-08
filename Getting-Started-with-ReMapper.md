@@ -64,7 +64,7 @@ And then to start running it, we enter:
 
 Congratulations! We now are fully set to start using ReMapper! We will now start to learn how to use ReMapper! 
 
-[Click here](https://github.com/Nasafrasa/ReMapperTutorials/wiki/How-ReMapper-Works) to continue the tutorial.
+[Click here](https://github.com/Loopymtb/NoodleMappingGuide/wiki/How-ReMapper-Works) to continue the tutorial.
 
 ### **Sidenotes:**
 If you wanna stop now and continue later, you can! Just save your script.ts file and close VSC. Whenever you feel like coming back, open up VSC, make sure your still in the map folder, open the terminal (**Crtl+Shift+Backtick**), make sure your in the map folder in the terminal, and enter in: `denon rm`. After that you can continue creating!
