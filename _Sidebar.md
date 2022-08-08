@@ -18,5 +18,5 @@ Table of Contents:
 > nasafrasa's WIP ReMapper Tutorial
 >
 > - [Getting Started With ReMapper](https://github.com/Loopymtb/NoodleMappingGuide/wiki/Getting-Started-with-ReMapper)
-> - [How ReMapper Works]()
+> - [How ReMapper Works](https://github.com/Loopymtb/NoodleMappingGuide/wiki/How-ReMapper-Works)
 > - [Constants and Changing Map Properties]()
