@@ -1,0 +1,16 @@
+Table of Contents:
+
+[Home](https://github.com/Loopymtb/NoodleMappingGuide/wiki)
+
+> ReMapper
+> - [Custom Lasers and lighting](https://github.com/Loopymtb/NoodleMappingGuide/wiki/Remapper#custom-lasers-and-lighting)
+>
+
+> Scuffed Walls
+> - [Welcome to Getting Started With Scuffed Walls](https://github.com/Loopymtb/NoodleMappingGuide/wiki/Scuffed-Walls#welcome-to-getting-started-with-scuffed-walls)
+> - [Scuffed Walls Setup](https://github.com/Loopymtb/NoodleMappingGuide/wiki/Scuffed-Walls#scuffed-walls-setup)
+> - [Chroma/Noodle Properties Syntax](https://github.com/Loopymtb/NoodleMappingGuide/wiki/Scuffed-Walls#chromanoodle-properties-syntax)
+> - [Other Properties](https://github.com/Loopymtb/NoodleMappingGuide/wiki/Scuffed-Walls#other-properties)
+> - [Scuffed Walls Functions](https://github.com/Loopymtb/NoodleMappingGuide/wiki/Scuffed-Walls#scuffed-walls-functions)
+> - [ModelToWall](https://github.com/Loopymtb/NoodleMappingGuide/wiki/Scuffed-Walls#modeltowall)
+> - [Text To Wall](https://github.com/Loopymtb/NoodleMappingGuide/wiki/Scuffed-Walls#text-to-wall)
