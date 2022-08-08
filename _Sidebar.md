@@ -15,7 +15,6 @@ Table of Contents:
 > - [ModelToWall](https://github.com/Loopymtb/NoodleMappingGuide/wiki/Scuffed-Walls#modeltowall)
 > - [Text To Wall](https://github.com/Loopymtb/NoodleMappingGuide/wiki/Scuffed-Walls#text-to-wall)
 
-> nasafrasa's WIP ReMapper Tutorial
 > - 
 > - [Getting Started With ReMapper]()
 > - [How ReMapper Works]()
