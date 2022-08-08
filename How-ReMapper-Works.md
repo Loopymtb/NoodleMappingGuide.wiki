@@ -1,6 +1,3 @@
-### This Page is still **Incomplete!**
-I am still working on finishing this tutorial, so wait a bit for the finished product.
-
 # How ReMapper Works
 Alright so if you had followed the steps before, you should have already have this template in script.ts:
 ```ts
