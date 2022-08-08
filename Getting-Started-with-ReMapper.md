@@ -34,6 +34,8 @@ Finally after all that (important) stuff we can start programming and making mod
 ## Installing Deno and Setting up ReMapper
 If you want to follow along 1:1 with the map I'll be using, use [this](https://github.com/Nasafrasa/ReMapperTutorials/tree/main/Templates/ReMapper%20Tutorial%20Template%20Map) template.
 
+[**CLICK HERE FOR A VIDEO VERSION**](https://www.youtube.com/watch?v=Se0txymiRHM)
+
 So first of all we open VSC (Visual Studio Code) and open our map folder by pressing **Crtl+K** and then **Crtl+O**. Then we select our map folder and click "Open". After this we want to install Deno, this is what ReMapper runs off of and makes everything faster and easier to use. To install Deno we open a terminal in VSC by pressing **Crtl+Shift+Backtick**. We then navigate to the map folder in the terminal by copying the path to our map and put it into the terminal:
 - `cd "(Folder Path Here)"`, in my case it would look like: `cd "H:\SteamLibrary\steamapps\common\Beat Saber\Beat Saber_Data\CustomWIPLevels\Tutorial"`
 
