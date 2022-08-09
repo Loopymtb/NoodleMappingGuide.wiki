@@ -1,7 +1,7 @@
 # How ReMapper Works
 Alright so if you had followed the steps before, you should have already have this template in script.ts:
 ```ts
-import { Difficulty } from "https://deno.land/x/remapper@2.0.1/src/mod.ts"
+import { Difficulty } from "https://deno.land/x/remapper@2.0.2/src/mod.ts"
 
 const map = new Difficulty("ExpertPlusLawless.dat", "ExpertPlusStandard.dat");
 
@@ -14,10 +14,10 @@ I will go over what all of this code does, since they are **very** important pie
 ## Importing ReMapper Classes
 ```ts
 // Default
-import { Difficulty } from "https://deno.land/x/remapper@2.0.1/src/mod.ts"
+import { Difficulty } from "https://deno.land/x/remapper@2.0.2/src/mod.ts"
 
 // How you would add more classes
-import { Difficulty, Wall, info, } from "https://deno.land/x/remapper@2.0.1/src/mod.ts"
+import { Difficulty, Wall, info, } from "https://deno.land/x/remapper@2.0.2/src/mod.ts"
 ```
 What this does is import classes from ReMapper. So in this it's already importing the "Difficulty" class into our code, there are many more we usually want in our code, and I will tell you which classes you'll need when we're writing code for certain things. How you would add more classes is just by adding a comma followed by the class name, its not too hard!
 
