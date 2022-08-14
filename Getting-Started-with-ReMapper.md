@@ -50,6 +50,8 @@ We then enter this in to set up ReMapper for our map:
 Then for ReMapper's setup files we enter:
 - `rm_setup`
 
+If this doesn't work try going [here](https://git-scm.com/downloads) and download Git. (Swifter said he fixed that but I don't think he did lmao)
+
 Now we should install the official Deno extension in VSC by first pressing **Crtl+Shift+X** (or by clicking the four squares icon on the left), and then searching for Deno. Select the first one (which should have the little blue check) and press "Install". We go back to our code by pressing **Crtl+Shift+E** (or by clicking the document icon on the top left) and clicking on "script.ts". 
 
 Now VSC is gonna be mad at you that you're not using .js, so you tell it that you're using Deno. So say to your screen out loud "I'm using Deno idiot!", just kidding don't do that. Press Ctrl+Shift+P and search for "Deno Initialize Workspace Configuration" and then say yes to all of the pop-ups. To fix the link at the top just hover over and and click "Quick Fix" and press "Cache Dependency" or something like that (I actually don't know). Now we want to install Denon which makes the code automatically compile when we save our code.
