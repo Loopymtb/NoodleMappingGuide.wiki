@@ -3,6 +3,7 @@ Table of Contents:
 [Home](https://github.com/Loopymtb/NoodleMappingGuide/wiki)
 
 > ReMapper
+> - [Custom Environment](https://github.com/Loopymtb/NoodleMappingGuide/wiki/Remapper#custom-environment)
 > - [Custom Lasers and lighting](https://github.com/Loopymtb/NoodleMappingGuide/wiki/Remapper#custom-lasers-and-lighting)
 >
 
