@@ -4,10 +4,10 @@ So you want to start making some cool modcharts hey? Well your in luck! You shou
 
 **This tutorial includes:**
 - How to install ReMapper
-- How to use ReMapper to make Modcharts
-- How to use ReMapper Blender Exporter
+- How to use ReMapper to make Modcharts (WIP)
+- How to use ReMapper Blender Exporter (WIP)
 - Templates for tutorials
-- Blender tips and tricks
+- Blender tips and tricks (WIP)
 - How to make banger visuals
 
 **This tutorial _is NOT_:**
