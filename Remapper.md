@@ -1,5 +1,7 @@
 # Custom Environment
 
+before reading: This guide will mostly mention cubes in blender but you can use any primitive shape you want(just don't edit the meshes excluding position, rotation, and scale of the whole object).
+
 If you are just getting started with remapper and need a better explanation of what it does and how to install it click [here](https://github.com/Loopymtb/NoodleMappingGuide/wiki/Getting-Started-with-ReMapper)
 
 ## __Setting up the code__
@@ -22,9 +24,9 @@ This is your function that's telling blender what is represented by a cube or ot
 
 ## __Setting Up Your Model In Blender__
 
-When you're making your model in blender there are always 2 things to note, 1. NEVER EVER CHANGE THE MESH OF THE DEFAULT CUBE!!!!!!! 2. Try not to go over 2,400 cubes or you will start to see lag!
+When you're making your model in blender there are always 2 things to note, 1. NEVER EVER CHANGE THE MESH OF A PRIMITIVE SHAPE!!!!!!! 2. Try not to go over 2,400 cubes or you will start to see lag!(still need to do some testing because the new geometry is less laggy than an environment piece)
 
-After you are done with you're model you're going to want to give every cube a material name corresponding to your code. For example, if you had "Cube" as the material name in your code then every object in blender with the material name Cube will be spawned in with your geometry type.
+After you are done with you'r model you're going to want to give every cube a material name corresponding to your code. For example, if you had "Cube" as the material name in your code then every object in blender with the material name Cube will be spawned in with your geometry type.
 
 To make a material for a cube click "Material Properties" in your sidebar and click "new" at the top. See the picture below for better example ->
 
