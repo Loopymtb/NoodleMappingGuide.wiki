@@ -24,7 +24,7 @@ There are multiple things you need to start mapping modcharts with ReMapper.
 - A Beat Saber map editor (I recommend using [ChroMapper](https://cm.topc.at/dl) instead of MMA2)
 - [Visual Studio Code](https://code.visualstudio.com/))
 - [Blender](https://www.blender.org/) (If you want to create custom environments)
-- [My map template](https://github.com/Nasafrasa/ReMapperTutorials/blob/main/Templates/ReMapper%20Tutorial%20Template%20Map/Tutorial.zip) (You do not need to use this when making your own maps, it's just a normal map, I just made it so you can follow along 1:1)
+- [My map template](https://github.com/Nasafrasa/ReMapperTemplates/tree/main/Templates/ReMapper%20Tutorial%20Template%20Map/Tutorial.zip) (You do not need to use this when making your own maps, it's just a normal map, I just made it so you can follow along 1:1)
 - Modded Beat Saber with Chroma and Noodle Extensions (that should've been obvious)
 - Some Helpful Beat Saber Stuff (Don't download these lmao): [(Chroma Logs)](https://github.com/StormPacer/How-to-Noodle/tree/main/Chroma%20Logs) [(Library made by Pangwen (Outdated))](https://pangwene.github.io/docs/remapper/index.html) [(ReMapper Constants)](https://github.com/Swifter1243/ReMapper/blob/master/src/constants.ts)
 - Motivation
